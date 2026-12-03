@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "release": {
+    "label": "2.32.7-cuda12.9",
+    "date": "2026-11-30"
+  },
+  "provenance": {
+    "manifest_sha256": "a1416f92b0405445c34071718c482f87e84efed94e6f70ac383686b91f0ab70f",
+    "tool_version": "0.1.0"
+  },
+  "components": [
+    {
+      "name": "nccl",
+      "description": "NCCL",
+      "license": "NVIDIA NVTX",
+      "soname_stems": [
+        "libnccl.so"
+      ],
+      "file_hashes": {
+        "91756bad6d1e00d986af725ee43a438ef42b409471e72f32aa9ec3dbb0fbf7e2": [
+          "2.32.7"
+        ],
+        "d112c4a62b3ecb7e7d1c7e246f43e48ccc3b1f95d5b6c17f4f492567b8ab2929": [
+          "2.32.7"
+        ]
+      },
+      "build_ids": {},
+      "version_markers": [],
+      "release_versions": {
+        "2.32.7": [
+          "2.32.7-cuda12.9"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+    "release_date": "2026-11-30",
+    "release_label": "2.32.7-cuda12.9",
+    "release_product": "nccl-nccl-stable-cuda-12",
+    "nccl": {
+        "name": "NCCL",
+        "license": "NVIDIA NVTX",
+        "license_path": "nccl/LICENSE.txt",
+        "version": "2.32.7",
+        "linux-x86_64": {
+            "relative_path": "nccl/linux-x86_64/nccl-linux-x86_64-2.32.7-archive.tar.xz",
+            "sha256": "91756bad6d1e00d986af725ee43a438ef42b409471e72f32aa9ec3dbb0fbf7e2",
+            "md5": "398e0c39eceb58632d019df394c0510b",
+            "size": "432887548"
+        },
+        "linux-sbsa": {
+            "relative_path": "nccl/linux-sbsa/nccl-linux-sbsa-2.32.7-archive.tar.xz",
+            "sha256": "d112c4a62b3ecb7e7d1c7e246f43e48ccc3b1f95d5b6c17f4f492567b8ab2929",
+            "md5": "0e3698996c491d561ef1bfdfaae679fe",
+            "size": "425948792"
+        }
+    }
+}

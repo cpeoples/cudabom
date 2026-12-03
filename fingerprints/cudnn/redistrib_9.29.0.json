@@ -1,0 +1,518 @@
+{
+  "schema_version": 3,
+  "release": {
+    "label": "9.29.0",
+    "date": "2026-12-02"
+  },
+  "provenance": {
+    "manifest_sha256": "11c16f5f73211f1375cf062717d5f0831c68e2962d89d08b794c47510f6d8347",
+    "corpus_sha256": [
+      "1898267b3cd5e8349d2c6b078348c5eba8c99c1b954c14ac2abe2304bf038518",
+      "2d3bd3b2a0eea4ac499f6c42004d14c38bb485bb771f7df1c445baf0352cb9c6",
+      "2f1c76f71cc8b161e1d4cc39aa50a191cdf07d666b154d330efeeb91631aa744",
+      "3a3136ecabf70a5384567051fc9eec50a4e3cff6315a5f82e21189afdd1b8cba",
+      "44a9f0794ae362ff4d009414d9149c9636a74e76256193dc8f164d5d1de3ec98",
+      "c49a5a3896ecdaf84054e1d6f824ef42df1c19a19af91597783fd9402b9296d5",
+      "d941ed10c4e61ad05e6d13d6047bb5bba5d2be0d2385acc38bf238ae870f3226",
+      "e2074f49e41e3d0d07e13b953a8110325d6eff8ad7878e4416c9645e8105f74f"
+    ],
+    "tool_version": "0.1.0"
+  },
+  "components": [
+    {
+      "name": "cudnn",
+      "description": "NVIDIA CUDA Deep Neural Network library",
+      "soname_stems": [
+        "libcudnn.so",
+        "libcudnn_adv.so",
+        "libcudnn_cnn.so",
+        "libcudnn_engines_precompiled.so",
+        "libcudnn_engines_runtime_compiled.so",
+        "libcudnn_engines_tensor_ir.so",
+        "libcudnn_engines_tensor_ir_static.a",
+        "libcudnn_engines_tensor_ir_static_v9.a",
+        "libcudnn_ext.so",
+        "libcudnn_graph.so",
+        "libcudnn_heuristic.so",
+        "libcudnn_ops.so"
+      ],
+      "file_hashes": {
+        "0683a7c520649027a0639b5b47667621b6be7ce51bcff4f9dcff9d22368eadb7": [
+          "9.29.0.40"
+        ],
+        "0aadda58c2c3897c8c400b515169c20cff938ae7aa0e2e28e8b386a9c442ef57": [
+          "9.29.0.40"
+        ],
+        "0ab647a3cddf8668df38e838a2b7a5e5b42145c8e579b733b87a56facb3dd584": [
+          "9.29.0.40"
+        ],
+        "12000cb98f40466620b7f67d376199c4a29f8beaec284db573e7a22ef12e0ae8": [
+          "9.29.0.40"
+        ],
+        "17a6a722bc5054933b06698f08bb9599d531a227052ab509ffbefa079621d4bf": [
+          "9.29.0.40"
+        ],
+        "1898267b3cd5e8349d2c6b078348c5eba8c99c1b954c14ac2abe2304bf038518": [
+          "9.29.0.40"
+        ],
+        "277ee6ffc0e74851970d149107bf97c6b71a6891610a500c911d33b78888d257": [
+          "9.29.0.40"
+        ],
+        "2d3bd3b2a0eea4ac499f6c42004d14c38bb485bb771f7df1c445baf0352cb9c6": [
+          "9.29.0.40"
+        ],
+        "2f1c76f71cc8b161e1d4cc39aa50a191cdf07d666b154d330efeeb91631aa744": [
+          "9.29.0.40"
+        ],
+        "3707d59f0c88ce109c9879a84071d37e1e994fa196e197921920f113b9eb7ee5": [
+          "9.29.0.40"
+        ],
+        "3a3136ecabf70a5384567051fc9eec50a4e3cff6315a5f82e21189afdd1b8cba": [
+          "9.29.0.40"
+        ],
+        "3c69985c92964f292ea09d7850a521a2c4a655148a7372e55bd1fa63058324be": [
+          "9.29.0.40"
+        ],
+        "44a9f0794ae362ff4d009414d9149c9636a74e76256193dc8f164d5d1de3ec98": [
+          "9.29.0.40"
+        ],
+        "44d0878e0b8ebf7f5508edc53b90ff39c883b3e2894617f3f60e6ab5a28ad82e": [
+          "9.29.0.40"
+        ],
+        "45ef0ef560be027d3d3febacf6c1025a055766ff029f585bdd80481ec6078e3a": [
+          "9.29.0.40"
+        ],
+        "51029877d3ae62da20eedde10096518106f5c13113b70ab026aeeefa73434d54": [
+          "9.29.0.40"
+        ],
+        "54f430f6eff380fceddaf35f2e31c8af62405a4161729e8eabbb5796947003ed": [
+          "9.29.0.40"
+        ],
+        "55f7b76a376dc416972061ace6f989830701038496c9e2eb583cc5c784f176b1": [
+          "9.29.0.40"
+        ],
+        "5784d86306d334107d345680db834da611b84f61ee860d7c2de3a095254f7828": [
+          "9.29.0.40"
+        ],
+        "5b9783debc7eb7b7b9149b0d903476aba44579579a628028132ebea83dce055a": [
+          "9.29.0.40"
+        ],
+        "5be4e3eb6b6fdb25a01cfbdcf38e8daa41db396e8fbdf808541dd4ef354c9c42": [
+          "9.29.0.40"
+        ],
+        "5e045ef765adfd7b101c60b867b56628fc2e4c8f4437082687ff604233811ac0": [
+          "9.29.0.40"
+        ],
+        "607dc457e670f33ac960b101e86c7c5bbec4d2ccfdb8a10851dda42483fea572": [
+          "9.29.0.40"
+        ],
+        "615d14e7f6f985f399ad6ccc4c03ae9441ee4342d81299ed1f957bed6a084bc3": [
+          "9.29.0.40"
+        ],
+        "623730b02d03785641c9bb98b2b202d634e0e12d44c47c4f14ae78942c92304e": [
+          "9.29.0.40"
+        ],
+        "63df920e29a1ab0bfa3d3c857cca3f86d22e012f27b5364f006325c4a8ee47f6": [
+          "9.29.0.40"
+        ],
+        "6c9eb5f9e7be3cf33b17f97262c65ae1a741e8a1e84d63a1997e08b5e50f491e": [
+          "9.29.0.40"
+        ],
+        "6f0a18def54cfdb3617fb3d921f5ae859b301ab870a935352789002d5d50538d": [
+          "9.29.0.40"
+        ],
+        "7a380e02c542ce0b76c37c04f7decd812964c00a336b84633c24e15c60801401": [
+          "9.29.0.40"
+        ],
+        "7d0004f06c0bdd18dab6ebe077d28f657b06afc30623cce1fd309ee787d1ca2d": [
+          "9.29.0.40"
+        ],
+        "8013194d2cbfb9ea639e6626e95bb0e86c0a05c5b7173e828213acde0ae79d4b": [
+          "9.29.0.40"
+        ],
+        "8bfe60d7334c0b653323fe6cb9c027548e8b8d6915c9896cbbd0d0bfe706ee55": [
+          "9.29.0.40"
+        ],
+        "959aeb8eebde58b67a7636573dcbb1f795174dd01f11a8eba45a2da6bcc457db": [
+          "9.29.0.40"
+        ],
+        "986c8c86cc48af6bc34d2bf6962100d4c9a02cebd1525bc4766d86100dd58fb0": [
+          "9.29.0.40"
+        ],
+        "9b423f47495c3874d7c5c9931c1ef2f284585b955877445738b644ffe623c0a8": [
+          "9.29.0.40"
+        ],
+        "a2a8e598993e3b1ed22f8fadbb138a4595f9122b16d591172ee960342d56bce4": [
+          "9.29.0.40"
+        ],
+        "a5fb8604c2e00f7b4ba1af71b2e768076f8fe04e7126feced622575fa1a9c0d2": [
+          "9.29.0.40"
+        ],
+        "b01fd1f5040e58ca4dbdfe7b3715abd04d223e6cad803420b895861546217bb8": [
+          "9.29.0.40"
+        ],
+        "b218c7cc9b025443312dfc3db8739fa72314f9d7e5649baeaea9601743404a72": [
+          "9.29.0.40"
+        ],
+        "c49a5a3896ecdaf84054e1d6f824ef42df1c19a19af91597783fd9402b9296d5": [
+          "9.29.0.40"
+        ],
+        "d284fb1553303dc18f22cfbd7437ad59a800955791bb822a64befec999a7bf41": [
+          "9.29.0.40"
+        ],
+        "d5858ff22f0805421119fc8afd9ba8f14ececa98aca2632f0f3f6066117fc0c4": [
+          "9.29.0.40"
+        ],
+        "d941ed10c4e61ad05e6d13d6047bb5bba5d2be0d2385acc38bf238ae870f3226": [
+          "9.29.0.40"
+        ],
+        "db2f5cdb22db3336bb01d8b02775a1c356e5178e6e78021ba885b49c4534c5e9": [
+          "9.29.0.40"
+        ],
+        "dd8382d2cd83e4ce9c8371cf1e31c40af46abaa65cf74d9d54abcf0c70a69f12": [
+          "9.29.0.40"
+        ],
+        "ddf67eec7c7830f2351f1c8e09d0c43adbad95983a070ba09f151e38594c7cb3": [
+          "9.29.0.40"
+        ],
+        "e2074f49e41e3d0d07e13b953a8110325d6eff8ad7878e4416c9645e8105f74f": [
+          "9.29.0.40"
+        ],
+        "e4d35bd822d1faae1833756c2824b689d85074d5d994a032c3304ff9bdca4253": [
+          "9.29.0.40"
+        ],
+        "f5ed624fb80cb6c590c02c49139bb291ead48bdf1e8459658d54769d6488a9d9": [
+          "9.29.0.40"
+        ],
+        "f7329baaed1fcbd950ac3375574c0ce6c540d71abe7895073920a0517b6c7e2d": [
+          "9.29.0.40"
+        ],
+        "fa03a7a96546f2c260b3ff5b27b3b172fd1ddf52a0f8890c3e760a82260e140d": [
+          "9.29.0.40"
+        ]
+      },
+      "build_ids": {
+        "08edf3c7cb6e46418b7146bc7bb2df81cb9ebaea": [
+          "9.29.0.40"
+        ],
+        "0ae858987127a10c2bd72cf16664ad841ab3569c": [
+          "9.29.0.40"
+        ],
+        "20a41a299b47a527490c733ce8f4a447f9655420": [
+          "9.29.0.40"
+        ],
+        "26fa7fbd4c971596b965c0051b16a0cb00a3bccd": [
+          "9.29.0.40"
+        ],
+        "4198295c250ce84abd8bc25dea7482ca5fd998bf": [
+          "9.29.0.40"
+        ],
+        "55cf900a5e73f2c7b067273905974a53e06b0ad6": [
+          "9.29.0.40"
+        ],
+        "55d04f0a77a38f65ca78dc37a44195ba9c64cf0c": [
+          "9.29.0.40"
+        ],
+        "63dc2532a2d15904b694e5cb8096396c7dc508a1": [
+          "9.29.0.40"
+        ],
+        "863115ed51b6061ffbbe9eedf75d5659d2860593": [
+          "9.29.0.40"
+        ],
+        "a1c92e378c839c30b9b3ece4dd9f107c478aa7d6": [
+          "9.29.0.40"
+        ],
+        "aa13020f28d6546a962657a2e706739cb1174411": [
+          "9.29.0.40"
+        ],
+        "b0ebcce636b68e24df2b019202eb7f31eec67ccb": [
+          "9.29.0.40"
+        ],
+        "bcdfe65faf05b28c3ddb4b3a8f271479a9c9d30a": [
+          "9.29.0.40"
+        ],
+        "c2529bf51119f892203ac8ed3fb1d2dd3b2bc4e0": [
+          "9.29.0.40"
+        ],
+        "c67453a53837e2c86727893f2f5804de41c5c805": [
+          "9.29.0.40"
+        ],
+        "c86c50f0b02a6f4cf5828a32ee22d6935d66a35b": [
+          "9.29.0.40"
+        ],
+        "dec1c1934e7324083ff74e2f3658c388a52e75b4": [
+          "9.29.0.40"
+        ],
+        "ff69a2f08238418b03b6616e6d8072f238a7880f": [
+          "9.29.0.40"
+        ],
+        "ffc7b611611f9cd56e1cecc9d34cad02269ac4bc": [
+          "9.29.0.40"
+        ]
+      },
+      "version_markers": [],
+      "symbol_markers": [
+        "cudnnActivationBackward",
+        "cudnnActivationForward",
+        "cudnnAddTensor",
+        "cudnnAdvVersionCheck",
+        "cudnnB2BCausalConv1dBackward",
+        "cudnnB2BCausalConv1dForward",
+        "cudnnBackendCreateDescriptor",
+        "cudnnBackendDestroyDescriptor",
+        "cudnnBackendExecute",
+        "cudnnBackendFinalize",
+        "cudnnBackendGetAttribute",
+        "cudnnBackendInitialize",
+        "cudnnBackendPopulateCudaGraph",
+        "cudnnBackendSetAttribute",
+        "cudnnBackendUpdateCudaGraph",
+        "cudnnBatchNormalizationBackward",
+        "cudnnBatchNormalizationBackwardEx",
+        "cudnnBatchNormalizationForwardInference",
+        "cudnnBatchNormalizationForwardTraining",
+        "cudnnBatchNormalizationForwardTrainingEx",
+        "cudnnBuildRNNDynamic",
+        "cudnnCTCLoss",
+        "cudnnCTCLoss_v8",
+        "cudnnCausalConv1dBackward",
+        "cudnnCausalConv1dForward",
+        "cudnnCausalConv1dNwhBackward",
+        "cudnnCausalConv1dNwhForward",
+        "cudnnCnnVersionCheck",
+        "cudnnConvolutionBackwardBias",
+        "cudnnConvolutionBackwardData",
+        "cudnnConvolutionBackwardFilter",
+        "cudnnConvolutionBiasActivationForward",
+        "cudnnConvolutionForward",
+        "cudnnCreate",
+        "cudnnCreateActivationDescriptor",
+        "cudnnCreateAttnDescriptor",
+        "cudnnCreateCTCLossDescriptor",
+        "cudnnCreateConvolutionDescriptor",
+        "cudnnCreateDropoutDescriptor",
+        "cudnnCreateFilterDescriptor",
+        "cudnnCreateFusedOpsConstParamPack",
+        "cudnnCreateFusedOpsPlan",
+        "cudnnCreateFusedOpsVariantParamPack",
+        "cudnnCreateLRNDescriptor",
+        "cudnnCreateOpTensorDescriptor",
+        "cudnnCreatePoolingDescriptor",
+        "cudnnCreateRNNDataDescriptor",
+        "cudnnCreateRNNDescriptor",
+        "cudnnCreateReduceTensorDescriptor",
+        "cudnnCreateSeqDataDescriptor",
+        "cudnnCreateSpatialTransformerDescriptor",
+        "cudnnCreateTensorDescriptor",
+        "cudnnCreateTensorTransformDescriptor",
+        "cudnnDeriveBNTensorDescriptor",
+        "cudnnDeriveNormTensorDescriptor",
+        "cudnnDestroy",
+        "cudnnDestroyActivationDescriptor",
+        "cudnnDestroyAttnDescriptor",
+        "cudnnDestroyCTCLossDescriptor",
+        "cudnnDestroyConvolutionDescriptor",
+        "cudnnDestroyDropoutDescriptor",
+        "cudnnDestroyFilterDescriptor",
+        "cudnnDestroyFusedOpsConstParamPack",
+        "cudnnDestroyFusedOpsPlan",
+        "cudnnDestroyFusedOpsVariantParamPack",
+        "cudnnDestroyLRNDescriptor",
+        "cudnnDestroyOpTensorDescriptor",
+        "cudnnDestroyPoolingDescriptor",
+        "cudnnDestroyRNNDataDescriptor",
+        "cudnnDestroyRNNDescriptor",
+        "cudnnDestroyReduceTensorDescriptor",
+        "cudnnDestroySeqDataDescriptor",
+        "cudnnDestroySpatialTransformerDescriptor",
+        "cudnnDestroyTensorDescriptor",
+        "cudnnDestroyTensorTransformDescriptor",
+        "cudnnDivisiveNormalizationBackward",
+        "cudnnDivisiveNormalizationForward",
+        "cudnnDropoutBackward",
+        "cudnnDropoutForward",
+        "cudnnDropoutGetReserveSpaceSize",
+        "cudnnDropoutGetStatesSize",
+        "cudnnFFTCausalConv1dBackward",
+        "cudnnFFTCausalConv1dForward",
+        "cudnnFindConvolutionBackwardDataAlgorithm",
+        "cudnnFindConvolutionBackwardDataAlgorithmEx",
+        "cudnnFindConvolutionBackwardFilterAlgorithm",
+        "cudnnFindConvolutionBackwardFilterAlgorithmEx",
+        "cudnnFindConvolutionForwardAlgorithm",
+        "cudnnFindConvolutionForwardAlgorithmEx",
+        "cudnnFusedOpsExecute",
+        "cudnnGetActivationDescriptor",
+        "cudnnGetActivationDescriptorSwishBeta",
+        "cudnnGetAttnDescriptor",
+        "cudnnGetBackdoor",
+        "cudnnGetBatchNormalizationBackwardExWorkspaceSize",
+        "cudnnGetBatchNormalizationForwardTrainingExWorkspaceSize",
+        "cudnnGetBatchNormalizationTrainingExReserveSpaceSize",
+        "cudnnGetCTCLossDescriptor",
+        "cudnnGetCTCLossDescriptorEx",
+        "cudnnGetCTCLossDescriptor_v8",
+        "cudnnGetCTCLossDescriptor_v9",
+        "cudnnGetCTCLossWorkspaceSize",
+        "cudnnGetCTCLossWorkspaceSize_v8",
+        "cudnnGetCallback",
+        "cudnnGetConvolution2dDescriptor",
+        "cudnnGetConvolution2dForwardOutputDim",
+        "cudnnGetConvolutionBackwardDataAlgorithmMaxCount",
+        "cudnnGetConvolutionBackwardDataAlgorithm_v7",
+        "cudnnGetConvolutionBackwardDataWorkspaceSize",
+        "cudnnGetConvolutionBackwardFilterAlgorithmMaxCount",
+        "cudnnGetConvolutionBackwardFilterAlgorithm_v7",
+        "cudnnGetConvolutionBackwardFilterWorkspaceSize",
+        "cudnnGetConvolutionForwardAlgorithmMaxCount",
+        "cudnnGetConvolutionForwardAlgorithm_v7",
+        "cudnnGetConvolutionForwardWorkspaceSize",
+        "cudnnGetConvolutionGroupCount",
+        "cudnnGetConvolutionMathType",
+        "cudnnGetConvolutionNdDescriptor",
+        "cudnnGetConvolutionNdForwardOutputDim",
+        "cudnnGetConvolutionReorderType",
+        "cudnnGetCudartVersion",
+        "cudnnGetDropoutDescriptor",
+        "cudnnGetErrorString",
+        "cudnnGetExecutionPlanWorkspaceSize",
+        "cudnnGetFilter4dDescriptor",
+        "cudnnGetFilterNdDescriptor",
+        "cudnnGetFilterSizeInBytes",
+        "cudnnGetFoldedConvBackwardDataDescriptors",
+        "cudnnGetFusedOpsConstParamPackAttribute",
+        "cudnnGetFusedOpsVariantParamPackAttribute",
+        "cudnnGetLRNDescriptor",
+        "cudnnGetLastErrorString",
+        "cudnnGetLibConfig",
+        "cudnnGetMaxDeviceVersion",
+        "cudnnGetModuleForDescriptor",
+        "cudnnGetMultiHeadAttnBuffers",
+        "cudnnGetMultiHeadAttnWeights",
+        "cudnnGetNormalizationBackwardWorkspaceSize",
+        "cudnnGetNormalizationForwardTrainingWorkspaceSize",
+        "cudnnGetNormalizationTrainingReserveSpaceSize",
+        "cudnnGetOpTensorDescriptor",
+        "cudnnGetPooling2dDescriptor",
+        "cudnnGetPooling2dForwardOutputDim",
+        "cudnnGetPoolingNdDescriptor",
+        "cudnnGetPoolingNdForwardOutputDim",
+        "cudnnGetProperty",
+        "cudnnGetRNNDataDescriptor",
+        "cudnnGetRNNDescriptor_v8",
+        "cudnnGetRNNDropoutLocationsInternal",
+        "cudnnGetRNNTempSpaceSizes",
+        "cudnnGetRNNWeightParams",
+        "cudnnGetRNNWeightSpaceSize",
+        "cudnnGetReduceTensorDescriptor",
+        "cudnnGetReductionIndicesSize",
+        "cudnnGetReductionWorkspaceSize",
+        "cudnnGetSeqDataDescriptor",
+        "cudnnGetStream",
+        "cudnnGetTensor4dDescriptor",
+        "cudnnGetTensorNdDescriptor",
+        "cudnnGetTensorSizeInBytes",
+        "cudnnGetTensorTransformDescriptor",
+        "cudnnGetTime",
+        "cudnnGetTimeDiffString",
+        "cudnnGetVersion",
+        "cudnnGnnAggHgBasisPostBackward",
+        "cudnnGnnAggHgBasisPostForward",
+        "cudnnGnnAggSimpleBackward",
+        "cudnnGnnAggSimpleForward",
+        "cudnnGnnMhaGatBackward",
+        "cudnnGnnMhaGatForward",
+        "cudnnGnnMhaGatV2Backward",
+        "cudnnGnnMhaGatV2Forward",
+        "cudnnGnnMhaSimpleBackward",
+        "cudnnGnnMhaSimpleForward",
+        "cudnnGraphVersionCheck",
+        "cudnnIm2Col",
+        "cudnnInitTransformDest",
+        "cudnnLRNCrossChannelBackward",
+        "cudnnLRNCrossChannelForward",
+        "cudnnLongFFTCausalConv1dBackward",
+        "cudnnLongFFTCausalConv1dForward",
+        "cudnnLongFFTCausalConv1dGetBufferSizes",
+        "cudnnMakeFusedOpsPlan",
+        "cudnnMultiHeadAttnBackwardData",
+        "cudnnMultiHeadAttnBackwardWeights",
+        "cudnnMultiHeadAttnForward",
+        "cudnnNormalizationBackward",
+        "cudnnNormalizationForwardInference",
+        "cudnnNormalizationForwardTraining",
+        "cudnnOpTensor",
+        "cudnnOpsVersionCheck",
+        "cudnnPoolingBackward",
+        "cudnnPoolingForward",
+        "cudnnQueryRuntimeError",
+        "cudnnRNNBackwardData_v8",
+        "cudnnRNNBackwardWeights_v8",
+        "cudnnRNNForward",
+        "cudnnRNNGetClip_v8",
+        "cudnnRNNGetClip_v9",
+        "cudnnRNNSetClip_v8",
+        "cudnnRNNSetClip_v9",
+        "cudnnReduceTensor",
+        "cudnnReorderFilterAndBias",
+        "cudnnRestoreDropoutDescriptor",
+        "cudnnScaleTensor",
+        "cudnnSetActivationDescriptor",
+        "cudnnSetActivationDescriptorSwishBeta",
+        "cudnnSetAttnDescriptor",
+        "cudnnSetBackdoor",
+        "cudnnSetBackdoorEx",
+        "cudnnSetCTCLossDescriptor",
+        "cudnnSetCTCLossDescriptorEx",
+        "cudnnSetCTCLossDescriptor_v8",
+        "cudnnSetCTCLossDescriptor_v9",
+        "cudnnSetCallback",
+        "cudnnSetConvolution2dDescriptor",
+        "cudnnSetConvolutionGroupCount",
+        "cudnnSetConvolutionMathType",
+        "cudnnSetConvolutionNdDescriptor",
+        "cudnnSetConvolutionReorderType",
+        "cudnnSetDropoutDescriptor",
+        "cudnnSetFilter4dDescriptor",
+        "cudnnSetFilterNdDescriptor",
+        "cudnnSetFusedOpsConstParamPackAttribute",
+        "cudnnSetFusedOpsVariantParamPackAttribute",
+        "cudnnSetLRNDescriptor",
+        "cudnnSetOpTensorDescriptor",
+        "cudnnSetPooling2dDescriptor",
+        "cudnnSetPoolingNdDescriptor",
+        "cudnnSetRNNDataDescriptor",
+        "cudnnSetRNNDescriptor_v8",
+        "cudnnSetReduceTensorDescriptor",
+        "cudnnSetSeqDataDescriptor",
+        "cudnnSetSpatialTransformerNdDescriptor",
+        "cudnnSetStream",
+        "cudnnSetTensor",
+        "cudnnSetTensor4dDescriptor",
+        "cudnnSetTensor4dDescriptorEx",
+        "cudnnSetTensorNdDescriptor",
+        "cudnnSetTensorNdDescriptorEx",
+        "cudnnSetTensorTransformDescriptor",
+        "cudnnSnprintf",
+        "cudnnSoftmaxBackward",
+        "cudnnSoftmaxForward",
+        "cudnnSpatialTfGridGeneratorBackward",
+        "cudnnSpatialTfGridGeneratorForward",
+        "cudnnSpatialTfSamplerBackward",
+        "cudnnSpatialTfSamplerForward",
+        "cudnnSubquadraticOpsVersionCheck",
+        "cudnnTransformFilter",
+        "cudnnTransformTensor",
+        "cudnnTransformTensorEx",
+        "cudnn_adv_infer_version",
+        "cudnn_graph_version",
+        "cudnn_ops_infer_version"
+      ],
+      "release_versions": {
+        "9.29.0.40": [
+          "9.29.0"
+        ]
+      }
+    }
+  ]
+}

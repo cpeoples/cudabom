@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "component": "nccl",
+      "version": "2.32.7",
+      "platform": "linux-sbsa",
+      "url": "https://developer.download.nvidia.com/compute/nccl/redist/nccl/linux-sbsa/nccl-linux-sbsa-2.32.7-archive.tar.xz",
+      "sha256": "d112c4a62b3ecb7e7d1c7e246f43e48ccc3b1f95d5b6c17f4f492567b8ab2929"
+    },
+    {
+      "component": "nccl",
+      "version": "2.32.7",
+      "platform": "linux-x86_64",
+      "url": "https://developer.download.nvidia.com/compute/nccl/redist/nccl/linux-x86_64/nccl-linux-x86_64-2.32.7-archive.tar.xz",
+      "sha256": "91756bad6d1e00d986af725ee43a438ef42b409471e72f32aa9ec3dbb0fbf7e2"
+    }
+  ]
+}
