@@ -5052,6 +5052,48 @@
       "note": "torch: third-party CUDA-bundling wheel (detection-only) 1.4.0, discovered from PyPI (753.4 MB).",
       "sha256": "271d4d1e44df6ed57c530f8849b028447c62b8a19b8e8740dd9baa56e7f682c1",
       "url": "https://files.pythonhosted.org/packages/f6/6a/6c094d561eeee5c640422662bdb5e7291a458e4f6d0cc487fd25dab6e92e/torch-1.4.0-cp27-cp27m-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [
+        {
+          "component": "cudnn",
+          "version": "8.9.6.50"
+        }
+      ],
+      "id": "wheel-nvidia-cudnn-cu12-8.9.6.50",
+      "kind": "wheel",
+      "note": "nvidia-cudnn-cu12: official NVIDIA wheel 8.9.6.50, discovered from PyPI (704.7 MB).",
+      "sha256": "02fbdf6a9f00ba88da68b275d1f175111cc01bbe2294fb688cd309fd61af8844",
+      "url": "https://files.pythonhosted.org/packages/4e/0b/e1fc837406108250dcbe36592f77d264adc6274770b162a5eb449b127280/nvidia_cudnn_cu12-8.9.6.50-py3-none-manylinux1_x86_64.whl"
+    },
+    {
+      "expect": [
+        {
+          "component": "cudnn",
+          "version": "9.29.0.40"
+        }
+      ],
+      "id": "wheel-nvidia-cudnn-cu13-9.29.0.40",
+      "kind": "wheel",
+      "note": "nvidia-cudnn-cu13: official NVIDIA wheel 9.29.0.40, discovered from PyPI (498.4 MB).",
+      "sha256": "281e8733cf5fa4b43c062d39b4286a053567ac21f786de87a7c1794bd5e92c82",
+      "url": "https://files.pythonhosted.org/packages/b7/93/026d80a7faa58a6df3e2fbefb68f8951362d62d91ef9a7f2cea3d586612f/nvidia_cudnn_cu13-9.29.0.40-py3-none-manylinux_2_27_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-tensorflow-2.5.1",
+      "kind": "wheel",
+      "note": "tensorflow: third-party CUDA-bundling wheel (detection-only) 2.5.1, discovered from PyPI (454.3 MB).",
+      "sha256": "98fa15e14e225be2891c0a42f0be3810001a52887f3cadb0eaec0d20c6dbc4af",
+      "url": "https://files.pythonhosted.org/packages/bc/15/f4c54dd6fbfc9f026551d40521ead110c8639c746e185a8a5243eb9be3d8/tensorflow-2.5.1-cp36-cp36m-manylinux2010_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-torch-1.3.1",
+      "kind": "wheel",
+      "note": "torch: third-party CUDA-bundling wheel (detection-only) 1.3.1, discovered from PyPI (734.6 MB).",
+      "sha256": "d8e1d904a6193ed14a4fed220b00503b2baa576e71471286d1ebba899c851fae",
+      "url": "https://files.pythonhosted.org/packages/60/24/067b6e52dc4f7ea932c159f25e86ece443eb148b35f5b8fcae22fe85155b/torch-1.3.1-cp27-cp27m-manylinux1_x86_64.whl"
     }
   ],
   "schema_version": 1
