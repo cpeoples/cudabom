@@ -1,0 +1,207 @@
+{
+  "schema_version": 3,
+  "release": {
+    "label": "6.1.0",
+    "date": "2026-12-01"
+  },
+  "provenance": {
+    "manifest_sha256": "6853adcd4a9cfdbd74fc0b8f013889c759add29976b18dfbc216c88e37f6faed",
+    "corpus_sha256": [
+      "04bfc64c6a3b6d4175d4b12f9465a4bf86e3ed0566e4f7b40c8a523de5c7e606",
+      "6ae05e27ccab303fdb29009605a6ddf5abfc64be7fd95ae43c5e615bf69d3376",
+      "bef703f5754162eee72e69ca88eecd75b5484688b75f9dc4f1120d8f785778ce",
+      "ffb28bb76a1524f86de44bb2ed16b45841677d925326cd9199e3a017dacdd324"
+    ],
+    "tool_version": "0.1.0"
+  },
+  "components": [
+    {
+      "name": "nvcomp",
+      "description": "NVIDIA nvCOMP library",
+      "license": "nvCOMP library",
+      "soname_stems": [
+        "libnvcomp.so",
+        "libnvcomp_cpu.so"
+      ],
+      "file_hashes": {
+        "04bfc64c6a3b6d4175d4b12f9465a4bf86e3ed0566e4f7b40c8a523de5c7e606": [
+          "6.1.0.15"
+        ],
+        "09861697d90ced9b09b313a34499b78c7fff7a01d0d82d2924538fcc91cff3a7": [
+          "6.1.0.15"
+        ],
+        "16340d7515a0c2d2c5b5dc9b0e6fe8f740ec18a668df9c1d19252b6e17b309a1": [
+          "6.1.0.15"
+        ],
+        "2bd89c7dd9e0e4034f586f24935a036f95efd6ca2e9033bbeb9a21be7bc3e6f7": [
+          "6.1.0.15"
+        ],
+        "2cf7c18b35463f1568b0de2d129eff41bda9d3721cbb4388e65c42998e43bbe5": [
+          "6.1.0.15"
+        ],
+        "628e2c2fba309441b5df40131955e3fa62698ef75bb6876691770b3bcb609fa4": [
+          "6.1.0.15"
+        ],
+        "6ae05e27ccab303fdb29009605a6ddf5abfc64be7fd95ae43c5e615bf69d3376": [
+          "6.1.0.15"
+        ],
+        "81ad90ed538cc27f9890ed7ec2656fafb83d5357ccfd080c1fddb0da12cb1712": [
+          "6.1.0.15"
+        ],
+        "9cd47ce0ea99db74745169990b03045f522fc3be76e2536e03d8eb2846d84877": [
+          "6.1.0.15"
+        ],
+        "bef703f5754162eee72e69ca88eecd75b5484688b75f9dc4f1120d8f785778ce": [
+          "6.1.0.15"
+        ],
+        "d655b6ca447aa1adcaa3660220dae70ebce3ad1d323117fdfb38a3d7cc5a4e20": [
+          "6.1.0.15"
+        ],
+        "db894c6ee249737dc739ebfa72defbc1a3dbf12b61cc21d4894f1680fc460893": [
+          "6.1.0.15"
+        ],
+        "ffb28bb76a1524f86de44bb2ed16b45841677d925326cd9199e3a017dacdd324": [
+          "6.1.0.15"
+        ]
+      },
+      "build_ids": {
+        "03aff715bde17e9e2beca816e5219256c1f665fb": [
+          "6.1.0.15"
+        ],
+        "2028ac24e31ef4f120539a4f59eb1980259f5054": [
+          "6.1.0.15"
+        ],
+        "375e273a16623157c8a6491cb7456a11ba0b05a4": [
+          "6.1.0.15"
+        ],
+        "521123c3accc6ba0e1690a21f9b0ae9feaa0b75e": [
+          "6.1.0.15"
+        ],
+        "586d7d26640c26575858647f42d7d29287d173d3": [
+          "6.1.0.15"
+        ],
+        "7e088815f87bdfc051e3413dbc6e8370b03f4668": [
+          "6.1.0.15"
+        ],
+        "8bbd75b8203d6773d2d762dd0f7dbb1f887dde56": [
+          "6.1.0.15"
+        ]
+      },
+      "version_markers": [],
+      "symbol_markers": [
+        "nvcompBatchedANSCompressAsync",
+        "nvcompBatchedANSCompressGetMaxOutputChunkSize",
+        "nvcompBatchedANSCompressGetRequiredAlignments",
+        "nvcompBatchedANSCompressGetTempSize",
+        "nvcompBatchedANSCompressGetTempSizeSync",
+        "nvcompBatchedANSDecompressAsync",
+        "nvcompBatchedANSDecompressAsyncEx",
+        "nvcompBatchedANSDecompressGetRequiredAlignments",
+        "nvcompBatchedANSDecompressGetTempSize",
+        "nvcompBatchedANSDecompressGetTempSizeSync",
+        "nvcompBatchedANSGetDecompressSizeAsync",
+        "nvcompBatchedBitcompCompressAsync",
+        "nvcompBatchedBitcompCompressGetMaxOutputChunkSize",
+        "nvcompBatchedBitcompCompressGetRequiredAlignments",
+        "nvcompBatchedBitcompCompressGetTempSize",
+        "nvcompBatchedBitcompCompressGetTempSizeSync",
+        "nvcompBatchedBitcompDecompressAsync",
+        "nvcompBatchedBitcompDecompressAsyncEx",
+        "nvcompBatchedBitcompDecompressGetRequiredAlignments",
+        "nvcompBatchedBitcompDecompressGetTempSize",
+        "nvcompBatchedBitcompDecompressGetTempSizeSync",
+        "nvcompBatchedBitcompGetDecompressSizeAsync",
+        "nvcompBatchedCRC32Async",
+        "nvcompBatchedCRC32GetHeuristicConf",
+        "nvcompBatchedCRC32SearchConf",
+        "nvcompBatchedCRC64Async",
+        "nvcompBatchedCRC64GetHeuristicConf",
+        "nvcompBatchedCRC64SearchConf",
+        "nvcompBatchedCascadedCompressAsync",
+        "nvcompBatchedCascadedCompressGetMaxOutputChunkSize",
+        "nvcompBatchedCascadedCompressGetRequiredAlignments",
+        "nvcompBatchedCascadedCompressGetTempSize",
+        "nvcompBatchedCascadedCompressGetTempSizeSync",
+        "nvcompBatchedCascadedDecompressAsync",
+        "nvcompBatchedCascadedDecompressAsyncEx",
+        "nvcompBatchedCascadedDecompressGetRequiredAlignments",
+        "nvcompBatchedCascadedDecompressGetTempSize",
+        "nvcompBatchedCascadedDecompressGetTempSizeSync",
+        "nvcompBatchedCascadedGetDecompressSizeAsync",
+        "nvcompBatchedDeflateCompressAsync",
+        "nvcompBatchedDeflateCompressGetMaxOutputChunkSize",
+        "nvcompBatchedDeflateCompressGetRequiredAlignments",
+        "nvcompBatchedDeflateCompressGetTempSize",
+        "nvcompBatchedDeflateCompressGetTempSizeSync",
+        "nvcompBatchedDeflateDecompressAsync",
+        "nvcompBatchedDeflateDecompressAsyncEx",
+        "nvcompBatchedDeflateDecompressGetRequiredAlignments",
+        "nvcompBatchedDeflateDecompressGetTempSize",
+        "nvcompBatchedDeflateDecompressGetTempSizeSync",
+        "nvcompBatchedDeflateGetDecompressSizeAsync",
+        "nvcompBatchedGdeflateCompressAsync",
+        "nvcompBatchedGdeflateCompressGetMaxOutputChunkSize",
+        "nvcompBatchedGdeflateCompressGetRequiredAlignments",
+        "nvcompBatchedGdeflateCompressGetTempSize",
+        "nvcompBatchedGdeflateCompressGetTempSizeSync",
+        "nvcompBatchedGdeflateDecompressAsync",
+        "nvcompBatchedGdeflateDecompressAsyncEx",
+        "nvcompBatchedGdeflateDecompressGetRequiredAlignments",
+        "nvcompBatchedGdeflateDecompressGetTempSize",
+        "nvcompBatchedGdeflateDecompressGetTempSizeSync",
+        "nvcompBatchedGdeflateGetDecompressSizeAsync",
+        "nvcompBatchedGzipCompressAsync",
+        "nvcompBatchedGzipCompressGetMaxOutputChunkSize",
+        "nvcompBatchedGzipCompressGetRequiredAlignments",
+        "nvcompBatchedGzipCompressGetTempSize",
+        "nvcompBatchedGzipCompressGetTempSizeSync",
+        "nvcompBatchedGzipDecompressAsync",
+        "nvcompBatchedGzipDecompressAsyncEx",
+        "nvcompBatchedGzipDecompressGetRequiredAlignments",
+        "nvcompBatchedGzipDecompressGetTempSize",
+        "nvcompBatchedGzipDecompressGetTempSizeSync",
+        "nvcompBatchedGzipGetDecompressSizeAsync",
+        "nvcompBatchedLZ4CompressAsync",
+        "nvcompBatchedLZ4CompressGetMaxOutputChunkSize",
+        "nvcompBatchedLZ4CompressGetRequiredAlignments",
+        "nvcompBatchedLZ4CompressGetTempSize",
+        "nvcompBatchedLZ4CompressGetTempSizeSync",
+        "nvcompBatchedLZ4DecompressAsync",
+        "nvcompBatchedLZ4DecompressAsyncEx",
+        "nvcompBatchedLZ4DecompressGetRequiredAlignments",
+        "nvcompBatchedLZ4DecompressGetTempSize",
+        "nvcompBatchedLZ4DecompressGetTempSizeSync",
+        "nvcompBatchedLZ4GetDecompressSizeAsync",
+        "nvcompBatchedSnappyCompressAsync",
+        "nvcompBatchedSnappyCompressGetMaxOutputChunkSize",
+        "nvcompBatchedSnappyCompressGetRequiredAlignments",
+        "nvcompBatchedSnappyCompressGetTempSize",
+        "nvcompBatchedSnappyCompressGetTempSizeSync",
+        "nvcompBatchedSnappyDecompressAsync",
+        "nvcompBatchedSnappyDecompressAsyncEx",
+        "nvcompBatchedSnappyDecompressGetRequiredAlignments",
+        "nvcompBatchedSnappyDecompressGetTempSize",
+        "nvcompBatchedSnappyDecompressGetTempSizeSync",
+        "nvcompBatchedSnappyGetDecompressSizeAsync",
+        "nvcompBatchedZstdCompressAsync",
+        "nvcompBatchedZstdCompressGetMaxOutputChunkSize",
+        "nvcompBatchedZstdCompressGetRequiredAlignments",
+        "nvcompBatchedZstdCompressGetTempSize",
+        "nvcompBatchedZstdCompressGetTempSizeSync",
+        "nvcompBatchedZstdDecompressAsync",
+        "nvcompBatchedZstdDecompressAsyncEx",
+        "nvcompBatchedZstdDecompressGetRequiredAlignments",
+        "nvcompBatchedZstdDecompressGetTempSize",
+        "nvcompBatchedZstdDecompressGetTempSizeSync",
+        "nvcompBatchedZstdGetDecompressSizeAsync",
+        "nvcompGetProperties",
+        "nvcompGetStatusString"
+      ],
+      "release_versions": {
+        "6.1.0.15": [
+          "6.1.0"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "component": "nvcomp",
+      "version": "6.1.0.15",
+      "platform": "linux-sbsa-cuda12",
+      "url": "https://developer.download.nvidia.com/compute/nvcomp/redist/nvcomp/linux-sbsa/nvcomp-linux-sbsa-6.1.0.15_cuda12-archive.tar.xz",
+      "sha256": "04bfc64c6a3b6d4175d4b12f9465a4bf86e3ed0566e4f7b40c8a523de5c7e606"
+    },
+    {
+      "component": "nvcomp",
+      "version": "6.1.0.15",
+      "platform": "linux-sbsa-cuda13",
+      "url": "https://developer.download.nvidia.com/compute/nvcomp/redist/nvcomp/linux-sbsa/nvcomp-linux-sbsa-6.1.0.15_cuda13-archive.tar.xz",
+      "sha256": "ffb28bb76a1524f86de44bb2ed16b45841677d925326cd9199e3a017dacdd324"
+    },
+    {
+      "component": "nvcomp",
+      "version": "6.1.0.15",
+      "platform": "linux-x86_64-cuda12",
+      "url": "https://developer.download.nvidia.com/compute/nvcomp/redist/nvcomp/linux-x86_64/nvcomp-linux-x86_64-6.1.0.15_cuda12-archive.tar.xz",
+      "sha256": "bef703f5754162eee72e69ca88eecd75b5484688b75f9dc4f1120d8f785778ce"
+    },
+    {
+      "component": "nvcomp",
+      "version": "6.1.0.15",
+      "platform": "linux-x86_64-cuda13",
+      "url": "https://developer.download.nvidia.com/compute/nvcomp/redist/nvcomp/linux-x86_64/nvcomp-linux-x86_64-6.1.0.15_cuda13-archive.tar.xz",
+      "sha256": "6ae05e27ccab303fdb29009605a6ddf5abfc64be7fd95ae43c5e615bf69d3376"
+    }
+  ]
+}

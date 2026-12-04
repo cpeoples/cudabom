@@ -1,0 +1,72 @@
+{
+  "schema_version": 3,
+  "release": {
+    "label": "0.12.0",
+    "date": "2026-12-02"
+  },
+  "provenance": {
+    "manifest_sha256": "ad85bc75db6324eaa3225065f2f58f8c501ee8b4f020130600ad9dd27f9cfd63",
+    "corpus_sha256": [
+      "6b856d6a648d5aeddda91ac27b652134b2564e7a8ebeaa3664b4106eb71eccdf",
+      "7a15e1cc8594418de1c4091d1635b34f5bd2c928774f8fdbc522e8b6e05fad2f",
+      "7a7760a3343a6bfb12ae8ef3ff3bd0bdc977e258fbfae8c005bb23dfdfd74790",
+      "f2aa2875a795c50c9c742b086ee0c8ec3db42edfd9959398c0d3980a294d62b8"
+    ],
+    "tool_version": "0.1.0"
+  },
+  "components": [
+    {
+      "name": "cublasmp",
+      "description": "NVIDIA cuBLASMP library",
+      "soname_stems": [
+        "libcublasmp.so"
+      ],
+      "file_hashes": {
+        "15094b91cedba26d844ec2eb9fd7c2600766dc63d541e2d38c24cd96134b5bed": [
+          "0.12.0.5952"
+        ],
+        "2c77b8530c072cc03f4d66f382532af47ce58bd98db858ca8b0b1e3f80a3791a": [
+          "0.12.0.5952"
+        ],
+        "4abc315cbfce73311a1bcfe959757f86b4d20bdb5645ee9314617d9c03743aa8": [
+          "0.12.0.5952"
+        ],
+        "6b856d6a648d5aeddda91ac27b652134b2564e7a8ebeaa3664b4106eb71eccdf": [
+          "0.12.0.5952"
+        ],
+        "7a15e1cc8594418de1c4091d1635b34f5bd2c928774f8fdbc522e8b6e05fad2f": [
+          "0.12.0.5952"
+        ],
+        "7a7760a3343a6bfb12ae8ef3ff3bd0bdc977e258fbfae8c005bb23dfdfd74790": [
+          "0.12.0.5952"
+        ],
+        "80bfa64b6cb26cc50937522e157cee7f270492777d57a46a6f8b6135dddca54d": [
+          "0.12.0.5952"
+        ],
+        "f2aa2875a795c50c9c742b086ee0c8ec3db42edfd9959398c0d3980a294d62b8": [
+          "0.12.0.5952"
+        ]
+      },
+      "build_ids": {
+        "1b4350a5030d0b26b6b8ff160b8e485c6722120d": [
+          "0.12.0.5952"
+        ],
+        "21b63e04920adfa9a7117e74a3a80f3b04110950": [
+          "0.12.0.5952"
+        ],
+        "5c89892e0c0ff9ba37fff67bba4be441602999d9": [
+          "0.12.0.5952"
+        ],
+        "a946d3584c18cf3629871aa77a12f26e6141549f": [
+          "0.12.0.5952"
+        ]
+      },
+      "version_markers": [],
+      "release_versions": {
+        "0.12.0.5952": [
+          "0.12.0"
+        ]
+      }
+    }
+  ]
+}
