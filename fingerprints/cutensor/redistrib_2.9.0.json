@@ -1,0 +1,219 @@
+{
+  "schema_version": 3,
+  "release": {
+    "label": "2.9.0",
+    "date": "2026-12-07"
+  },
+  "provenance": {
+    "manifest_sha256": "94f664263bd4f9a4ba4eca6d1ef7704d22656f078e81a3063c9c0a11811fd29e",
+    "corpus_sha256": [
+      "599abc0813f6df370142afab548bb221700b5556af43a5acaca54a7a6e9fcde3",
+      "91c8931e6cc4caf0990f5f7a91fd50277bafa5288463074376c05eaa78622e48",
+      "ae2d91ac86092a4f12414de5acbf662d850a1cfed6a478ed00ac4a32b682bf3c",
+      "f2beabafdbc4e7a62d5aeaad959224d26c410d4c43ddc85c08dbaeac3e4437b7"
+    ],
+    "tool_version": "0.1.0"
+  },
+  "components": [
+    {
+      "name": "cutensor",
+      "description": "NVIDIA cuTENSOR",
+      "license": "cuTensor",
+      "soname_stems": [
+        "libcutensor.so",
+        "libcutensorMg.so",
+        "libcutensorMp.so"
+      ],
+      "file_hashes": {
+        "3848ef8c5cf01fa93fb83c73a861167b7dfa4bba467dbde32c42e8cd3f8b0c64": [
+          "2.9.0.5"
+        ],
+        "3c45d45699b89f0d24a2fcff4132a1319bc1571be6c9a69684110854d9989672": [
+          "2.9.0.5"
+        ],
+        "3ea7162dfe268bafcfde29333afc529d823a4aa3980982af5d0f0865e947ffe0": [
+          "2.9.0.5"
+        ],
+        "41b28525fe76066317f8ab82619cb4e4f6eb61c7cda84d5e8108e8103e69af0f": [
+          "2.9.0.5"
+        ],
+        "44e78388f1eea0bf43251b06ed824c4c4d7cdbbb409c06af66b324abc82b9ef0": [
+          "2.9.0.5"
+        ],
+        "4ad1916a7d05e5fe0216c1b9182376c0d567198aa205a8636eeab13ee7d05996": [
+          "2.9.0.5"
+        ],
+        "583e235bda685445556ef567d6fead2ea8ce39d0629f3cdb0db3ccd40a39d49d": [
+          "2.9.0.5"
+        ],
+        "599abc0813f6df370142afab548bb221700b5556af43a5acaca54a7a6e9fcde3": [
+          "2.9.0.5"
+        ],
+        "6b2341878e81d45eac0af7e3a6c771cfc413417388a91fd7f90e83a9882110ff": [
+          "2.9.0.5"
+        ],
+        "8d2b8f983123fb31d4427542aad1473a241d806f56af3abf3daf63b02df5bef6": [
+          "2.9.0.5"
+        ],
+        "91c8931e6cc4caf0990f5f7a91fd50277bafa5288463074376c05eaa78622e48": [
+          "2.9.0.5"
+        ],
+        "9e2a087523f2e5937d3e88b04d664c119d8493a59ac239ec0131832881089b02": [
+          "2.9.0.5"
+        ],
+        "aaf2ad584109fc21d2ababa6d9e8ab419c37b522a79f58300d3cf465727ee43c": [
+          "2.9.0.5"
+        ],
+        "ae2d91ac86092a4f12414de5acbf662d850a1cfed6a478ed00ac4a32b682bf3c": [
+          "2.9.0.5"
+        ],
+        "ced12ae12ab3b7f074c65b345fc795f0c8e01b9317523a8cc2aefffcce6df138": [
+          "2.9.0.5"
+        ],
+        "ded8e0c7d70e013dc67c5e3e811f43f3a8e3e72d20fd595c24bc796ed7add6ec": [
+          "2.9.0.5"
+        ],
+        "e5a5c2d72b81b1fcb8dbf6ea88e67fad5234b7233c99bd7028df444a1ee47f0d": [
+          "2.9.0.5"
+        ],
+        "f2beabafdbc4e7a62d5aeaad959224d26c410d4c43ddc85c08dbaeac3e4437b7": [
+          "2.9.0.5"
+        ]
+      },
+      "build_ids": {
+        "5ca9a3e63a3be209019bb07df957bff118444b50": [
+          "2.9.0.5"
+        ],
+        "5d0259c25b83446aea074791df8b88a3b024feb5": [
+          "2.9.0.5"
+        ],
+        "780f34209e8b35bd18e4dcb54bb767422dc2e94b": [
+          "2.9.0.5"
+        ],
+        "7e9d9d7126ea300c8e7724e0f509fd664d6133d7": [
+          "2.9.0.5"
+        ],
+        "9ceb97bcf3a3ba8ab53f07ba1712cd189fce00f4": [
+          "2.9.0.5"
+        ],
+        "a9967255f0a4cd0234effe2d9d4a5a5944df0ff9": [
+          "2.9.0.5"
+        ]
+      },
+      "version_markers": [],
+      "symbol_markers": [
+        "CUTENSOR_COMPUTE_DESC_16BF",
+        "CUTENSOR_COMPUTE_DESC_16F",
+        "CUTENSOR_COMPUTE_DESC_32F",
+        "CUTENSOR_COMPUTE_DESC_3XTF32",
+        "CUTENSOR_COMPUTE_DESC_4X16F",
+        "CUTENSOR_COMPUTE_DESC_64F",
+        "CUTENSOR_COMPUTE_DESC_64F_FIXEDPOINT_EMULATED",
+        "CUTENSOR_COMPUTE_DESC_8XINT8",
+        "CUTENSOR_COMPUTE_DESC_9X16BF",
+        "CUTENSOR_COMPUTE_DESC_TF32",
+        "cutensorBlockSparseContract",
+        "cutensorComputeDescriptorGetAttribute",
+        "cutensorComputeDescriptorSetAttribute",
+        "cutensorContract",
+        "cutensorContractTrinary",
+        "cutensorCreate",
+        "cutensorCreateBlockSparseContraction",
+        "cutensorCreateBlockSparseTensorDescriptor",
+        "cutensorCreateComputeDescriptor",
+        "cutensorCreateContraction",
+        "cutensorCreateContractionTrinary",
+        "cutensorCreateElementwiseBinary",
+        "cutensorCreateElementwiseTrinary",
+        "cutensorCreateExtraction",
+        "cutensorCreateInsertion",
+        "cutensorCreatePermutation",
+        "cutensorCreatePlan",
+        "cutensorCreatePlanPreference",
+        "cutensorCreateReduction",
+        "cutensorCreateTensorDescriptor",
+        "cutensorDestroy",
+        "cutensorDestroyBlockSparseTensorDescriptor",
+        "cutensorDestroyComputeDescriptor",
+        "cutensorDestroyOperationDescriptor",
+        "cutensorDestroyPlan",
+        "cutensorDestroyPlanPreference",
+        "cutensorDestroyTensorDescriptor",
+        "cutensorElementwiseBinaryExecute",
+        "cutensorElementwiseTrinaryExecute",
+        "cutensorEstimateWorkspaceSize",
+        "cutensorExtract",
+        "cutensorGetCudartVersion",
+        "cutensorGetErrorString",
+        "cutensorGetVersion",
+        "cutensorHandleReadPlanCacheFromFile",
+        "cutensorHandleResizePlanCache",
+        "cutensorHandleWritePlanCacheToFile",
+        "cutensorInsert",
+        "cutensorLoggerForceDisable",
+        "cutensorLoggerOpenFile",
+        "cutensorLoggerSetCallback",
+        "cutensorLoggerSetFile",
+        "cutensorLoggerSetLevel",
+        "cutensorLoggerSetMask",
+        "cutensorMgContraction",
+        "cutensorMgContractionFindSetAttribute",
+        "cutensorMgContractionGetWorkspace",
+        "cutensorMgCopy",
+        "cutensorMgCopyGetWorkspace",
+        "cutensorMgCreate",
+        "cutensorMgCreateContractionDescriptor",
+        "cutensorMgCreateContractionFind",
+        "cutensorMgCreateContractionPlan",
+        "cutensorMgCreateCopyDescriptor",
+        "cutensorMgCreateCopyPlan",
+        "cutensorMgCreateTensorDescriptor",
+        "cutensorMgDestroy",
+        "cutensorMgDestroyContractionDescriptor",
+        "cutensorMgDestroyContractionFind",
+        "cutensorMgDestroyContractionPlan",
+        "cutensorMgDestroyCopyDescriptor",
+        "cutensorMgDestroyCopyPlan",
+        "cutensorMgDestroyTensorDescriptor",
+        "cutensorMpClearOperationCache",
+        "cutensorMpContract",
+        "cutensorMpCreate",
+        "cutensorMpCreateContraction",
+        "cutensorMpCreateFolding",
+        "cutensorMpCreatePlan",
+        "cutensorMpCreatePlanPreference",
+        "cutensorMpCreateRedistribution",
+        "cutensorMpCreateTensorDescriptor",
+        "cutensorMpCreateUnfolding",
+        "cutensorMpDestroy",
+        "cutensorMpDestroyOperationDescriptor",
+        "cutensorMpDestroyPlan",
+        "cutensorMpDestroyPlanPreference",
+        "cutensorMpDestroyTensorDescriptor",
+        "cutensorMpFold",
+        "cutensorMpPlanGetAttribute",
+        "cutensorMpRedistribute",
+        "cutensorMpSetStream",
+        "cutensorMpTensorDescriptorGetAttribute",
+        "cutensorMpUnfold",
+        "cutensorOperationDescriptorGetAttribute",
+        "cutensorOperationDescriptorSetAttribute",
+        "cutensorOperationEstimateRuntime",
+        "cutensorOperationNumAlgos",
+        "cutensorPermute",
+        "cutensorPlanGetAttribute",
+        "cutensorPlanPreferenceGetAttribute",
+        "cutensorPlanPreferenceSetAttribute",
+        "cutensorReadKernelCacheFromFile",
+        "cutensorReduce",
+        "cutensorTensorDescriptorSetAttribute",
+        "cutensorWriteKernelCacheToFile"
+      ],
+      "release_versions": {
+        "2.9.0.5": [
+          "2.9.0"
+        ]
+      }
+    }
+  ]
+}

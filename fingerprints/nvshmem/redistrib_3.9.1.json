@@ -1,0 +1,116 @@
+{
+  "schema_version": 3,
+  "release": {
+    "label": "3.9.1",
+    "date": "2026-12-07"
+  },
+  "provenance": {
+    "manifest_sha256": "eec5310313836642df4f9ffb1c82ace71ae4f7fac57d27dc069acb20cad5f3e8",
+    "corpus_sha256": [
+      "a4121f3b24c3974f250d522412612dc8853a9e915dd8f7e769f7e4ea6dd507b4",
+      "ce2a0dbc0b686b22148e9a618fdb883aee7ff4b9d7acaa075403c2bd554034e9",
+      "e99d33b8196ec46aa661507fda45c2716d8eaca1b62fdbeddfb20e35587c431b",
+      "fcebb612195b8508aea082eb7d883eab06af4e095d4533308ea077589cc0d4b6"
+    ],
+    "tool_version": "0.1.0"
+  },
+  "components": [
+    {
+      "name": "nvshmem",
+      "description": "NVIDIA nvshmem",
+      "license": "nvshmem",
+      "soname_stems": [
+        "libnvshmem_device.a",
+        "libnvshmem_host.so"
+      ],
+      "file_hashes": {
+        "0350cc6721000242a0af559ad22ae14e7dc72f885ac37a1c89dc96dacce4cbf3": [
+          "3.9.1"
+        ],
+        "0c63ad9ba7fbf80f9f2db21dcb5d4fe3cd4d5235ddd17b8d7ee2b0aa28d6a4e3": [
+          "3.9.1"
+        ],
+        "0ce441d55ff08dea94e2ac9441e669d1b5dc550252064bf9128e1a510868501d": [
+          "3.9.1"
+        ],
+        "0ebeff8ba599ad3328bc3f3a9a13d5302e6d33b903c8d0f64d90cf1cce11712b": [
+          "3.9.1"
+        ],
+        "1e4465c2187a08c84fc0b90238e32468d0becf2e422acf87427bc14f5944d2f2": [
+          "3.9.1"
+        ],
+        "21a2b4d6877b2e5effdd9ea2127c555e2e263649456264c2473c9c252b562962": [
+          "3.9.1"
+        ],
+        "337e8da28a15e7de2bb5c63500c52c6c6225e0b3f3f901fc9b152195ac98ba3c": [
+          "3.9.1"
+        ],
+        "3a3c1520f56d6c3205be95edc276f1ee9a4bf508d7125d717cc2b6beb7719749": [
+          "3.9.1"
+        ],
+        "4b1b07ec95032dd9b149d5d7daa6867b12ea6f25e7a92f507ca2ef784bd75014": [
+          "3.9.1"
+        ],
+        "4eb45b30c7a1daed6ea66ec51d9d95d6fdcf294791f11593d1b5662c5dd7b28e": [
+          "3.9.1"
+        ],
+        "59dc829a04d61164ad941a66c0799c7e10af16eec0a1bdb76aa32cd8fecee81d": [
+          "3.9.1"
+        ],
+        "7264983b9bdc46a43868edcb95a3f8d82bbc545a8bb5ac2a13ddcf5cf8b38ff8": [
+          "3.9.1"
+        ],
+        "9c6f9c26e2f576e24b267ddbf4c20e2e33c054d28367eb633720e25ffc103dce": [
+          "3.9.1"
+        ],
+        "a4121f3b24c3974f250d522412612dc8853a9e915dd8f7e769f7e4ea6dd507b4": [
+          "3.9.1"
+        ],
+        "c99b46cf77739a1341e177e84979daae934cac6d4ab08ea1ee91c5f5dd1b7ffd": [
+          "3.9.1"
+        ],
+        "ce2a0dbc0b686b22148e9a618fdb883aee7ff4b9d7acaa075403c2bd554034e9": [
+          "3.9.1"
+        ],
+        "d84e1c676dab864a1abdc6bc9f439634cfa918cb96ac873f89c62cb130d934c6": [
+          "3.9.1"
+        ],
+        "e5ed95b3a8c13ff348f60282348ee6997fba237ae54c12bd4c66d41382df60b5": [
+          "3.9.1"
+        ],
+        "e99d33b8196ec46aa661507fda45c2716d8eaca1b62fdbeddfb20e35587c431b": [
+          "3.9.1"
+        ],
+        "f08eb7377140a06edf034b72ee9fa4339c541e24a1c302fd546494bf836a1b91": [
+          "3.9.1"
+        ],
+        "fc96c3e484d3b01bd7e4e8edb127fc262300ea57b01fb0c35fb27630af1812ac": [
+          "3.9.1"
+        ],
+        "fcebb612195b8508aea082eb7d883eab06af4e095d4533308ea077589cc0d4b6": [
+          "3.9.1"
+        ]
+      },
+      "build_ids": {
+        "105ade7aa01ad4286461f0a7a9b293d64937cc29": [
+          "3.9.1"
+        ],
+        "35e331b214fbbd825ee70d5a8e6ba6fe796d6d35": [
+          "3.9.1"
+        ],
+        "3742952805e1317610aa1d143f14b25fb81fb857": [
+          "3.9.1"
+        ],
+        "f3bcbdc85e3071b74f882655fd5abe0d34545e43": [
+          "3.9.1"
+        ]
+      },
+      "version_markers": [],
+      "release_versions": {
+        "3.9.1": [
+          "3.9.1"
+        ]
+      }
+    }
+  ]
+}

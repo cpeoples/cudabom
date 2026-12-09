@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "component": "nvshmem",
+      "version": "3.9.1",
+      "platform": "linux-sbsa-cuda12",
+      "url": "https://developer.download.nvidia.com/compute/nvshmem/redist/libnvshmem/linux-sbsa/libnvshmem-linux-sbsa-3.9.1_cuda12-archive.tar.xz",
+      "sha256": "a4121f3b24c3974f250d522412612dc8853a9e915dd8f7e769f7e4ea6dd507b4"
+    },
+    {
+      "component": "nvshmem",
+      "version": "3.9.1",
+      "platform": "linux-sbsa-cuda13",
+      "url": "https://developer.download.nvidia.com/compute/nvshmem/redist/libnvshmem/linux-sbsa/libnvshmem-linux-sbsa-3.9.1_cuda13-archive.tar.xz",
+      "sha256": "ce2a0dbc0b686b22148e9a618fdb883aee7ff4b9d7acaa075403c2bd554034e9"
+    },
+    {
+      "component": "nvshmem",
+      "version": "3.9.1",
+      "platform": "linux-x86_64-cuda12",
+      "url": "https://developer.download.nvidia.com/compute/nvshmem/redist/libnvshmem/linux-x86_64/libnvshmem-linux-x86_64-3.9.1_cuda12-archive.tar.xz",
+      "sha256": "fcebb612195b8508aea082eb7d883eab06af4e095d4533308ea077589cc0d4b6"
+    },
+    {
+      "component": "nvshmem",
+      "version": "3.9.1",
+      "platform": "linux-x86_64-cuda13",
+      "url": "https://developer.download.nvidia.com/compute/nvshmem/redist/libnvshmem/linux-x86_64/libnvshmem-linux-x86_64-3.9.1_cuda13-archive.tar.xz",
+      "sha256": "e99d33b8196ec46aa661507fda45c2716d8eaca1b62fdbeddfb20e35587c431b"
+    }
+  ]
+}

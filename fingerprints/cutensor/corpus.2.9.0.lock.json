@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "component": "cutensor",
+      "version": "2.9.0.5",
+      "platform": "linux-sbsa-cuda12",
+      "url": "https://developer.download.nvidia.com/compute/cutensor/redist/libcutensor/linux-sbsa/libcutensor-linux-sbsa-2.9.0.5_cuda12-archive.tar.xz",
+      "sha256": "ae2d91ac86092a4f12414de5acbf662d850a1cfed6a478ed00ac4a32b682bf3c"
+    },
+    {
+      "component": "cutensor",
+      "version": "2.9.0.5",
+      "platform": "linux-sbsa-cuda13",
+      "url": "https://developer.download.nvidia.com/compute/cutensor/redist/libcutensor/linux-sbsa/libcutensor-linux-sbsa-2.9.0.5_cuda13-archive.tar.xz",
+      "sha256": "91c8931e6cc4caf0990f5f7a91fd50277bafa5288463074376c05eaa78622e48"
+    },
+    {
+      "component": "cutensor",
+      "version": "2.9.0.5",
+      "platform": "linux-x86_64-cuda12",
+      "url": "https://developer.download.nvidia.com/compute/cutensor/redist/libcutensor/linux-x86_64/libcutensor-linux-x86_64-2.9.0.5_cuda12-archive.tar.xz",
+      "sha256": "f2beabafdbc4e7a62d5aeaad959224d26c410d4c43ddc85c08dbaeac3e4437b7"
+    },
+    {
+      "component": "cutensor",
+      "version": "2.9.0.5",
+      "platform": "linux-x86_64-cuda13",
+      "url": "https://developer.download.nvidia.com/compute/cutensor/redist/libcutensor/linux-x86_64/libcutensor-linux-x86_64-2.9.0.5_cuda13-archive.tar.xz",
+      "sha256": "599abc0813f6df370142afab548bb221700b5556af43a5acaca54a7a6e9fcde3"
+    }
+  ]
+}
