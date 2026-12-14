@@ -81,7 +81,7 @@ flate2 = "1"
 tar = "0.4"
 sha2 = "0.11"
 memchr = "2"
-walkdir = "2"
+walkdir = "3"
 
 # HTTP client for the explicit, network-using `db update` fetch. `ureq` is a
 # small, blocking, pure-Rust client; rustls avoids a system OpenSSL dependency
