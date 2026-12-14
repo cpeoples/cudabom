@@ -23,6 +23,10 @@ jobs:
   test:
     name: fmt, clippy, test (${{ matrix.name }})
     runs-on: ${{ matrix.runner }}
+    # Fail fast on a stuck runner so the capacity re-run workflow can retry,
+    # instead of waiting for the platform to cancel the queued job near the
+    # 15 minute mark with no steps run.
+    timeout-minutes: 30
     permissions:
       contents: read
     strategy:
@@ -34,7 +38,7 @@ jobs:
           - name: linux-aarch64
             runner: ubuntu-24.04-arm
           - name: macos-aarch64
-            runner: macos-latest
+            runner: macos-15
 
     steps:
       - name: Harden Runner

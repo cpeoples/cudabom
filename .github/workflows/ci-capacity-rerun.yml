@@ -1,0 +1,60 @@
+name: ci-capacity-rerun
+
+# Re-run CI jobs that never acquired a runner. A saturated runner pool can
+# leave a queued job cancelled with zero steps near the 15 minute mark, which
+# reads as a red check though no code failed. Retry only when every failure is
+# such a capacity timeout and the attempt count is under the cap.
+
+on:
+  workflow_run:
+    workflows: [CI]
+    types: [completed]
+
+permissions:
+  contents: read
+
+jobs:
+  rerun:
+    name: Re-run runnerless CI jobs
+    runs-on: ubuntu-latest
+    if: ${{ github.event.workflow_run.conclusion == 'failure' && github.event.workflow_run.run_attempt < 3 }}
+    permissions:
+      actions: write
+    steps:
+      - name: Harden Runner
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab  # v2.24.0
+        with:
+          egress-policy: audit
+
+      - name: Re-run only if the sole failures were capacity timeouts
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+        run: |
+          set -euo pipefail
+
+          jobs_json=$(gh api --paginate \
+            "repos/$REPO/actions/runs/$RUN_ID/jobs" \
+            --jq '.jobs[] | {name, conclusion, steps: (.steps | length)}')
+
+          # A real failure ran steps; a capacity timeout is cancelled with none.
+          real_failures=$(printf '%s\n' "$jobs_json" \
+            | jq -rc 'select(.conclusion == "failure")' | wc -l | tr -d ' ')
+          capacity_timeouts=$(printf '%s\n' "$jobs_json" \
+            | jq -rc 'select(.conclusion == "cancelled" and .steps == 0)' | wc -l | tr -d ' ')
+
+          echo "real failures: $real_failures, capacity timeouts: $capacity_timeouts"
+
+          if [ "$real_failures" -ne 0 ]; then
+            echo "A job failed after running steps; leaving the run red for review."
+            exit 0
+          fi
+
+          if [ "$capacity_timeouts" -eq 0 ]; then
+            echo "No runnerless jobs to retry; nothing to do."
+            exit 0
+          fi
+
+          echo "Re-running failed jobs for run $RUN_ID (attempt ${{ github.event.workflow_run.run_attempt }})."
+          gh api -X POST "repos/$REPO/actions/runs/$RUN_ID/rerun-failed-jobs"
