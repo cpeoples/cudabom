@@ -1,0 +1,173 @@
+{
+  "schema_version": 3,
+  "release": {
+    "label": "26.12.0",
+    "date": "2026-12-14"
+  },
+  "provenance": {
+    "manifest_sha256": "b472bbd888eadfe22465c70a77024f03b14403ef935ab71403a32cda3ecb3902",
+    "corpus_sha256": [
+      "27ff8f13433744a28ce277fc3488a3f97dfec0687d9bdfdaa5500edf7818ab2f",
+      "6e889a3994722243f7c13b09d8b27ef53075fe93bd8ecb18231e8a94ae4a9c4b",
+      "8965877ee60d5338a14fd4182605887375a02b95be4e08fcbc99b24af852ad27",
+      "edbf2d4362e2317c12bd94e224fca22b9622bb6d517261c16ac5f9e5667631fa"
+    ],
+    "tool_version": "0.1.0"
+  },
+  "components": [
+    {
+      "name": "cuquantum",
+      "description": "NVIDIA cuQuantum",
+      "license": "cuQuantum",
+      "soname_stems": [
+        "libcudensitymat.so",
+        "libcupauliprop.so",
+        "libcustabilizer.so",
+        "libcustatevec.so",
+        "libcutensornet.so"
+      ],
+      "file_hashes": {
+        "0562e2570dd054681ed6a3aeb02f2cb12257e3656f97463adbde660630929669": [
+          "26.12.0.14"
+        ],
+        "11ca40f762e22ef57c3a7990b6a93566385d0e94bb761290a53c44eb2d07ab32": [
+          "26.12.0.14"
+        ],
+        "19f758d1f60576b9ba5a897e6ca114e6c200d1778e0d0dfb0dc3f8ece8f32bf7": [
+          "26.12.0.14"
+        ],
+        "2299eced51ae48cf73a38b897e73a4616457f7a6ae16cac2e613feaf6df3d0b7": [
+          "26.12.0.14"
+        ],
+        "27ff8f13433744a28ce277fc3488a3f97dfec0687d9bdfdaa5500edf7818ab2f": [
+          "26.12.0.14"
+        ],
+        "363757b0acef49cd57e0667890f5ab8987e1158c816b3db165c0d758ae76e57c": [
+          "26.12.0.14"
+        ],
+        "3ae310f7ae7e41923616ec9456698c6592f2c36e3070374a11d631fcac25034f": [
+          "26.12.0.14"
+        ],
+        "4467bef45268fe0c0eb2fd7100868a0ff88e43e38bf562fba13a90869347e308": [
+          "26.12.0.14"
+        ],
+        "4b4831e628352f2b9bcfacf8dd066bf32d3cccb249ed7a7df8e1499277523acd": [
+          "26.12.0.14"
+        ],
+        "58bbd117940deec8a2de7236e72998fb1e335dda668895ff3bfeea0c765fb933": [
+          "26.12.0.14"
+        ],
+        "6e889a3994722243f7c13b09d8b27ef53075fe93bd8ecb18231e8a94ae4a9c4b": [
+          "26.12.0.14"
+        ],
+        "714336d423619bf273f5c543334c9a99135fb1c4084a378d72d773449d1ea90e": [
+          "26.12.0.14"
+        ],
+        "80bac954d7a9977464162e6d06a5875ee83b3869196f95910690a33ebb63ecc7": [
+          "26.12.0.14"
+        ],
+        "81c12e0c8f668a0cc8b714c8ec678e1cf183eecfb5ae580eb402748d9bb2e730": [
+          "26.12.0.14"
+        ],
+        "8965877ee60d5338a14fd4182605887375a02b95be4e08fcbc99b24af852ad27": [
+          "26.12.0.14"
+        ],
+        "9c5271ccd57507330ed446d92a4fc30d4de535fbf11d641fabfa7a01bcce33d0": [
+          "26.12.0.14"
+        ],
+        "a9d38626a4cc731996a663fb885aed154e28d86f67ffc5094ef7d70f6cc97dfb": [
+          "26.12.0.14"
+        ],
+        "b2a7508e495cb572256266c2c8b971fb39c012aef7b60ca2c71896021c723e37": [
+          "26.12.0.14"
+        ],
+        "c80aaa7a702656ad2e707c85fd1c6787c3f3d74d5298f0404ac9f0687b86cf26": [
+          "26.12.0.14"
+        ],
+        "d00749b6837c2239c91b515c69054cf6c1bc476b782349adb08d6e864304076e": [
+          "26.12.0.14"
+        ],
+        "d41bfd3f0f96d8c26dd6a2ef3410ec3c62ce468af3ccbd29773ef7081a704f8a": [
+          "26.12.0.14"
+        ],
+        "d7213276e8add74c1840f6194ca2ba5234db9ce6d8b6237dee196ee1dc9d3b2e": [
+          "26.12.0.14"
+        ],
+        "e2b33f8c20c0449dd2e2c1dabdea3e9234219f2eef02fa107a59f67bdeb3b7ac": [
+          "26.12.0.14"
+        ],
+        "edbf2d4362e2317c12bd94e224fca22b9622bb6d517261c16ac5f9e5667631fa": [
+          "26.12.0.14"
+        ]
+      },
+      "build_ids": {
+        "1bc6b670d9e9bbfd96952ff2e98a28f84e372137": [
+          "26.12.0.14"
+        ],
+        "1c35b9321aab92598b549d1bcaec2fe6d097aad3": [
+          "26.12.0.14"
+        ],
+        "20399522c13bd5eb9d87bf2c88374f1fe39743f4": [
+          "26.12.0.14"
+        ],
+        "24a092dc518c7cf683681ba1ea3df05b7e4cba69": [
+          "26.12.0.14"
+        ],
+        "2dd7b552135111a183c5dde6b620aa0c52ff952f": [
+          "26.12.0.14"
+        ],
+        "37ce18e42050758cab347c9eb136f4f96fe19a19": [
+          "26.12.0.14"
+        ],
+        "4a3980248683a09dd423029ac6b03f2f0b086463": [
+          "26.12.0.14"
+        ],
+        "4aab1a1c09f1ff224a9f6e46147ad0c72edf1ce5": [
+          "26.12.0.14"
+        ],
+        "5bce9d3bb3d1186fbb3767b217fc68b5e8211708": [
+          "26.12.0.14"
+        ],
+        "6256490926e557e4d710ea00bebf60523d6e250f": [
+          "26.12.0.14"
+        ],
+        "6f13a477e15ce8388cfd7547e87e1b2afc3469ae": [
+          "26.12.0.14"
+        ],
+        "871a8d6f8f5005da9d8b1ffca21a9b1edba08480": [
+          "26.12.0.14"
+        ],
+        "93b463329e5a9ff67ece6f6a9bb06584e1962db9": [
+          "26.12.0.14"
+        ],
+        "9e24edf7e9dd3b23e88f6453b2f740c1b577639d": [
+          "26.12.0.14"
+        ],
+        "a834dd62803cba706f5fc76fe3deb4ecac2461e9": [
+          "26.12.0.14"
+        ],
+        "a9511aa89e4cdbd21103d2348d3dc93a22377772": [
+          "26.12.0.14"
+        ],
+        "ae602584aebc19aefa492b5e05402f14dbce11ff": [
+          "26.12.0.14"
+        ],
+        "c4c96c3c167f889a5fb19d9383ff560d6ca6cafd": [
+          "26.12.0.14"
+        ],
+        "e51e73ec96c5516420311a79b785069bf89bb6eb": [
+          "26.12.0.14"
+        ],
+        "f80cacf0172491561d8097773b5b139f6b501d8a": [
+          "26.12.0.14"
+        ]
+      },
+      "version_markers": [],
+      "release_versions": {
+        "26.12.0.14": [
+          "26.12.0"
+        ]
+      }
+    }
+  ]
+}
