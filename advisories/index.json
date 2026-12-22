@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_commit": "dcd65738be248a6d670492e48fe7921f3e869883",
+  "source_commit": "f1f1e40c38262cb0d7b567d11dbb079753440ba0",
   "advisories": [
     {
       "id": "CVE-2022-21821",
