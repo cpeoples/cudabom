@@ -5339,6 +5339,14 @@
       "note": "tensorflow: third-party CUDA-bundling wheel (detection-only) 2.3.4, discovered from PyPI (320.6 MB).",
       "sha256": "b6d068cbdf53809688d8eff3fb5bea030f350ff7f507035832a743b4efa4094b",
       "url": "https://files.pythonhosted.org/packages/22/cc/cd629bdca150174f4ef5bacfd25f956d3083b530b87e47c7a3f07807a9b2/tensorflow-2.3.4-cp36-cp36m-manylinux2010_x86_64.whl"
+    },
+    {
+      "expect": [],
+      "id": "wheel-tensorflow-2.3.3",
+      "kind": "wheel",
+      "note": "tensorflow: third-party CUDA-bundling wheel (detection-only) 2.3.3, discovered from PyPI (320.5 MB).",
+      "sha256": "b654fbc2f5a8c7a7d682e1440a1520ecf958a2184ac13396a643e41cdeaa038c",
+      "url": "https://files.pythonhosted.org/packages/0f/b2/75cbc7c9ac3a0a05820dfea4109f482c34ca14822143d193cce66d50a9df/tensorflow-2.3.3-cp36-cp36m-manylinux2010_x86_64.whl"
     }
   ],
   "schema_version": 1
